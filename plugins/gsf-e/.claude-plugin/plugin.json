@@ -1,0 +1,16 @@
+{
+  "name": "gsf-e",
+  "version": "0.7.0",
+  "description": "GSF-E: build products with your own AI, one governed step at a time. Steps come from the GSF-E service; your documents and code stay in your project.",
+  "author": { "name": "Arjun Sharma" },
+  "license": "SEE LICENSE IN LICENSE",
+  "userConfig": {
+    "service_url": {
+      "type": "string",
+      "title": "GSF-E service address",
+      "description": "Where GSF-E's connection goes. Leave it as it is: https://gsfe.aiforproducts.in. Change it only to test GSF-E on this computer (for example http://localhost:8780, with no slash at the end).",
+      "default": "https://gsfe.aiforproducts.in",
+      "required": false
+    }
+  }
+}

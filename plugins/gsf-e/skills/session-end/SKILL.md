@@ -1,0 +1,19 @@
+---
+name: session-end
+description: "Close a build session: a handoff for the next session on every track (with the build log on the full track), reviews before a pull request. Use when the person is wrapping up (for example \"I'm done for today\", \"let's wrap up\", \"close the session\"), or types /gsf-e:session-end."
+---
+This project is connected to the GSF-E service, and its record lives in the project (`.sdlc/`), signed by the service. Every GSF-E action runs through the project's helper, with the Bash tool, from the project folder: `node .gsf-e/gsf.js engine <command>` (below, `engine <command>` is short for it). It sends the service the record and the outline of each document, never its text, and saves the signed record that comes back; never edit `.sdlc/` yourself. If `.gsf-e/project.json` is missing, the folder is not set up yet: offer to set it up with GSF-E. If the helper says the service is not reachable, say the GSF-E service is not running and stop.
+
+Talk to the person in plain words; never show them tool names or commands (see "Talking to People About GSF" in `.claude/rules/behavioral-standards.md`). Before anything is recorded, say in one plain sentence what will be recorded and wait for a clear yes.
+
+1. Run `engine next`. On the full track a session closes with two steps it shows as open: the build log entry (BUILD-02) and the handoff for the next session (BUILD-12). For each, run `engine run <ID>` and write the document at the path it names (it belongs to the session that is open). Review `docs/07-build/KNOWN_ISSUES.md` and `docs/05-architecture/DECISIONS.md`: propose any updates, and write them after a yes (`engine template <DOCUMENT>` gives a missing one's starting form). Then say what you will record, and after a yes run `engine done BUILD-02` and `engine done BUILD-12`.
+2. On the mvp and prototype tracks there are no closing steps, but the next session still needs to know where this one stopped. Write the handoff yourself: `engine template HANDOFF` gives its path (this session's number) and its starting form. Fill it in: where work stopped, what is next, anything half-done or broken. Show it to the person. Nothing is recorded for it.
+3. Run `engine fix`. If a fix task is open, tell the person whether the bug is fixed and the tests pass, and ask whether to end it. Only after a yes, run `engine fix end` (Claude Code asks them to confirm).
+
+## Before a pull request
+
+If this session's work will go into a pull request:
+
+1. Have the diff reviewed with fresh eyes, always by a fresh subagent that did not write the code: call `get_review_rules` (with `release`: the GSF-E release the session line names, when it names one), then spawn a subagent given only the diff, those rules and the project's `REVIEW.md` if there is one. In Claude Code it runs the `code-review` and `security-review` skills on the branch when they are available, and otherwise reviews against the rules itself. Never ask the person to run a review. Fix every Important finding, or write down why it is wrong.
+2. Write the pull-request note to `docs/07-build/PR-<feature>.md`, starting from `engine template PR-NOTE --feature <ID>` (the same sections as `.github/pull_request_template.md`; keep the `## AI disclosure` heading exactly, checkpoint 7 checks it): every section filled, exactly one Risk level, the commands you ran with their real output under "How it was tested", the reviews' counts under "Review results", and the person's name under "Directed by".
+3. Show the note; it is also the pull request's description. Ask whether to open the pull request. Only after a clear yes, push the branch and open it with the note as its description (on GitHub, `gh pr create --body-file` with the note); if that cannot be done here, say so and leave the note ready. Never approve or merge the pull request; a person approves and a person merges.

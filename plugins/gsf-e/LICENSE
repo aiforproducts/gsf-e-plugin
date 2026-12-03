@@ -1,0 +1,54 @@
+GSF-E Plugin License
+
+Version 1.0. Copyright (c) 2026 Arjun Sharma. All rights reserved except as
+granted below.
+
+This plugin is published in a public repository so that Claude Code can install
+it. Being able to read or download it does not make it open source: only this
+licence applies.
+
+1. What this covers. The "Plugin" is the GSF-E plugin for Claude Code: the files
+   in this folder (its manifest, skills, hooks and scripts). Some of its scripts
+   (the upgrade's handling of documents and settings) come from the GSF-E engine;
+   they are tooling and are covered by this licence too. The Plugin does not
+   include the GSF-E method, its steps, routines, gates, checklists, templates or
+   rules, which only the GSF-E service provides, under the GSF-E Terms of Service.
+   The Safety Kit the Plugin writes into your projects has its own licence (the
+   GSF-E Safety Kit License, in each project's .gsf-e/LICENSE.md).
+
+2. Your licence. Arjun Sharma, sole proprietor, trading as AI for Products,
+   Brookefield, Bengaluru, Karnataka, and Gwalior, Madhya Pradesh, India ("the
+   Licensor") grants you a free, worldwide, non-exclusive, non-transferable
+   licence to install and run the Plugin, and to make the copies that installing
+   and running it need, in order to:
+   a. use the GSF-E service, while you may do so under its Terms of Service; and
+   b. at any time, also after your account or the service ends: save a copy of a
+      project's GSF-E record, disconnect a project from the GSF-E service, or
+      undo a GSF-E upgrade in a project.
+
+3. Not permitted. You may not, and may not help anyone to:
+   a. copy, publish, distribute, sell, rent or sublicense the Plugin or any part
+      of it, except by pointing others to the official GSF-E marketplace;
+   b. change the Plugin and use or share the changed version with the GSF-E
+      service, or use the Plugin or any part of it with any other service;
+   c. use the Plugin, or anything it receives from the GSF-E service, to copy,
+      collect, store or publish the GSF-E method or its steps, or to build or
+      offer a competing method, framework, product or service;
+   d. remove or change this licence or any copyright notice.
+
+4. Ending. Your licence under 2a ends when you may no longer use the GSF-E
+   service. Your licence under 2b continues. If you break section 3, the whole
+   licence ends at once.
+
+5. Third-party parts. The Plugin contains no third-party code. Claude Code and
+   Node.js, which run it, have their own terms.
+
+6. No warranty. The Plugin is provided "as is", without warranty of any kind.
+   To the extent the law allows, the Licensor is not liable for any loss arising
+   from its use; where the law does not allow that, the limits in the GSF-E Terms
+   of Service apply.
+
+7. Law. This licence is governed by the laws of India. Disputes go only to the
+   courts with jurisdiction over Gwalior, Madhya Pradesh, India.
+
+Contact: help@aiforproducts.in

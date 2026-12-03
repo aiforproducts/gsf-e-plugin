@@ -1,0 +1,6 @@
+{
+  "about": "The GSF-E kit's public keys. Set-up and kit upgrades write the kit only when its signed manifest verifies with one of them (kit-verify.js). A list, so a kit key can be replaced: add the new key, release the plugin, then remove the old one in a later release.",
+  "keys": [
+    { "id": "ed25519-504dcfd835c29e87", "alg": "ed25519", "spki": "MCowBQYDK2VwAyEAMvX2OYQF8kk6mCFGkziZZP4r7IrsIIh/qk85c8F6KU4=" }
+  ]
+}

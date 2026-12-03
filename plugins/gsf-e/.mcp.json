@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gsf-e": {
+      "type": "http",
+      "url": "${user_config.service_url}/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/sign-in-store.js\" headers --plugin \"${CLAUDE_PLUGIN_ROOT}\""
+    }
+  }
+}

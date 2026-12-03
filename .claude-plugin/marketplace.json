@@ -1,0 +1,12 @@
+{
+  "name": "aiforproducts",
+  "description": "GSF-E, from AI for Products: a governed software factory for building enterprise-grade software with your own AI coding assistant.",
+  "owner": { "name": "AI for Products", "email": "help@aiforproducts.in" },
+  "plugins": [
+    {
+      "name": "gsf-e",
+      "source": "./plugins/gsf-e",
+      "description": "GSF-E: build products with your own AI, one governed step at a time. Steps come from the GSF-E service; your documents and code stay in your project."
+    }
+  ]
+}
