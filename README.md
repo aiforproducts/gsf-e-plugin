@@ -24,29 +24,42 @@ Claude Code, git, the GitHub CLI, a repository on GitHub, and Node.js 18 or late
 
 GSF-E's [Security and trust page](https://aiforproducts.in/products/gsf-e/security/) lists everything the plugin and the safety kit add to your computer and your repository, what they send to the GSF-E service and what they never send (your code, the text of your documents), where data is processed, and how to remove GSF-E. The plugin's hook is [plugins/gsf-e/hooks/hooks.json](plugins/gsf-e/hooks/hooks.json) and its connection is [plugins/gsf-e/.mcp.json](plugins/gsf-e/.mcp.json). New to GSF-E? Try it on a test repository first.
 
-## Install in 3 steps
+## Install in 4 steps
 
-1. **Add the plugin.** In Claude Code, type:
+1. **Add the plugin to Claude Code,** once per computer. Pick the way that matches how you use Claude Code:
 
-   ```
-   /plugin install gsf-e --marketplace aiforproducts/gsf-e-plugin
-   ```
+   - **Claude Code in a terminal:** type this, press Enter, and choose **Install for you**. Claude Code first asks you to confirm this marketplace, then shows what the plugin adds (its skills, its hook and its connection to GSF-E).
 
-   Claude Code asks you to confirm this marketplace, then shows what the plugin adds (its skills, its hook and its connection to GSF-E) before anything installs. Choose **Install for you**. This needs Claude Code 2.1.275 or later; on an older one, type `/plugin marketplace add aiforproducts/gsf-e-plugin`, then `/plugin install gsf-e@aiforproducts`.
+     ```
+     /plugin install gsf-e --marketplace aiforproducts/gsf-e-plugin
+     ```
 
-   Or say to Claude: "Install the GSF-E plugin from the aiforproducts/gsf-e-plugin marketplace on GitHub." Your AI adds this marketplace and installs `gsf-e@aiforproducts`; Claude Code asks you to confirm.
+     This needs Claude Code 2.1.275 or later; on an older one, type `/plugin marketplace add aiforproducts/gsf-e-plugin`, then `/plugin install gsf-e@aiforproducts`.
 
-   **In VS Code,** the install command does not work in the chat panel: type `/plugins`, add `aiforproducts/gsf-e-plugin` on the **Marketplaces** tab, then install GSF-E from the **Plugins** tab.
+   - **Claude Code in VS Code:** type `/plugins` and press Enter: the **Manage plugins** window opens. On its **Marketplaces** tab, enter `aiforproducts/gsf-e-plugin` and add it. Then, on its **Plugins** tab, find **gsf-e**, click **Install** and choose **Install for you**.
 
-2. **Start a new Claude Code session,** so the plugin loads.
+   - **Either way:** or just say to Claude: "Install the GSF-E plugin from the aiforproducts/gsf-e-plugin marketplace on GitHub." Your AI adds this marketplace and installs `gsf-e@aiforproducts`; Claude Code asks you to confirm.
 
-3. **Set up your project.** Open your project folder in Claude Code and say:
+   - **Prefer a terminal outside Claude Code?** With Claude Code installed (version 2.1.292 or later), run this in any terminal, such as PowerShell or Terminal. It installs straight away, without Claude Code's "what this plugin adds" screen.
+
+     ```
+     claude plugin install gsf-e --marketplace aiforproducts/gsf-e-plugin
+     ```
+
+2. **Open your project in Claude Code.** GSF-E works on the folder Claude Code is opened in, so open it in your project's folder:
+
+   - **In a terminal:** go to your project's folder and run `claude`.
+   - **In VS Code:** open your project's folder (**File › Open Folder**), then open Claude Code.
+
+   If Claude Code was already open, close it and open it again in that folder, so GSF-E loads.
+
+3. **Set up your project.** Say:
 
    > Set up this project with GSF-E.
 
    Your AI gives you the link to the [Privacy Notice](https://aiforproducts.in/legal/privacy/), asks which name your teammates should see, shows you a short code and opens a sign-in page in your browser: check that the code matches, sign in with Google or GitHub and click Confirm. The first time only, GSF-E's sign-up page opens in your browser: it links to the full Terms and the Privacy Notice and asks your age, your country and about sanctions, with nothing answered for you; click **I agree** to accept. When the Terms change, the same page asks you to confirm once. Then reopen Claude Code in the folder and trust it. That is all: you sign in once per computer, and the GSF-E connection comes with the plugin. A sign-in that never finishes sign-up is deleted after 7 days.
 
-From then on, just talk: "what's next?", "where are we?", "I approve".
+4. **Start building.** Say "Let's start a project", then "What's next?". From then on, just talk: "what's next?", "where are we?", "I approve".
 
 ## Updates
 
