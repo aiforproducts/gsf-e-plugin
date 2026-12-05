@@ -4,7 +4,7 @@ status: living
 owner: Arjun Sharma
 phase: any
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-04
 tags: [service, plugin, marketplace, customers]
 ---
 
@@ -20,15 +20,25 @@ This repository holds the plugin only: the routines your AI follows, the set-up 
 
 Claude Code, git, the GitHub CLI, a repository on GitHub, and Node.js 18 or later. A Google or GitHub account to sign in with. GSF-E is for people 18 or older, and is not yet offered in the EU, the EEA, the UK, Jersey, Guernsey, the Isle of Man or Gibraltar.
 
+## Before you install
+
+GSF-E's [Security and trust page](https://aiforproducts.in/products/gsf-e/security/) lists everything the plugin and the safety kit add to your computer and your repository, what they send to the GSF-E service and what they never send (your code, the text of your documents), where data is processed, and how to remove GSF-E. The plugin's hook is [plugins/gsf-e/hooks/hooks.json](plugins/gsf-e/hooks/hooks.json) and its connection is [plugins/gsf-e/.mcp.json](plugins/gsf-e/.mcp.json). New to GSF-E? Try it on a test repository first.
+
 ## Install in 3 steps
 
-1. **Add the plugin.** In Claude Code, say:
+1. **Add the plugin.** In Claude Code, type:
 
-   > Install the GSF-E plugin from the aiforproducts/gsf-e-plugin marketplace on GitHub.
+   ```
+   /plugin install gsf-e --marketplace aiforproducts/gsf-e-plugin
+   ```
 
-   Your AI adds this marketplace and installs `gsf-e@aiforproducts`; Claude Code asks you to confirm.
+   Claude Code asks you to confirm this marketplace, then shows what the plugin adds (its skills, its hook and its connection to GSF-E) before anything installs. Choose **Install for you**. This needs Claude Code 2.1.275 or later; on an older one, type `/plugin marketplace add aiforproducts/gsf-e-plugin`, then `/plugin install gsf-e@aiforproducts`.
 
-2. **Restart Claude Code,** so the plugin loads.
+   Or say to Claude: "Install the GSF-E plugin from the aiforproducts/gsf-e-plugin marketplace on GitHub." Your AI adds this marketplace and installs `gsf-e@aiforproducts`; Claude Code asks you to confirm.
+
+   **In VS Code,** the install command does not work in the chat panel: type `/plugins`, add `aiforproducts/gsf-e-plugin` on the **Marketplaces** tab, then install GSF-E from the **Plugins** tab.
+
+2. **Start a new Claude Code session,** so the plugin loads.
 
 3. **Set up your project.** Open your project folder in Claude Code and say:
 
@@ -47,6 +57,12 @@ Say "update the GSF-E plugin" whenever you like, and always when GSF-E says your
 ## What the plugin keeps on your computer
 
 Your sign-in (your GSF-E id, the display name you chose and your sign-in tokens) is kept in one file in your user folder, `.gsf-e/sign-in.json`, never in a project. "Sign out of GSF-E" deletes it. The safety kit the plugin writes into a project is signed by GSF-E; the plugin checks that signature with the keys in `plugins/gsf-e/scripts/kit-keys.json` before it writes anything.
+
+## Remove GSF-E
+
+- **From a project:** say "disconnect from GSF-E". GSF-E's locks come off and your AI stops talking to the service; your code, documents and progress stay as they are, and the house rules and GitHub checks stay too, yours to keep. It works without the service.
+- **From this computer:** say "sign out of GSF-E", then type `/plugin uninstall gsf-e@aiforproducts` and `/plugin marketplace remove aiforproducts`, or ask Claude to uninstall the GSF-E plugin and remove its marketplace (in VS Code, use the `/plugins` menu).
+- **Your account:** say "close my GSF-E account". It is deleted at once; the record that you accepted the Terms is kept for 3 years, as the [Privacy Notice](https://aiforproducts.in/legal/privacy/) explains.
 
 ## Legal
 
