@@ -1,6 +1,6 @@
 {
   "name": "gsf-e",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "GSF-E: build products with your own AI, one governed step at a time. Steps come from the GSF-E service; your documents and code stay in your project.",
   "author": { "name": "Arjun Sharma" },
   "license": "SEE LICENSE IN LICENSE",

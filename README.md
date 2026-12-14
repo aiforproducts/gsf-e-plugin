@@ -4,7 +4,7 @@ status: living
 owner: Arjun Sharma
 phase: any
 created: 2026-11-18
-updated: 2026-12-04
+updated: 2026-12-14
 tags: [service, plugin, marketplace, customers]
 ---
 
@@ -12,7 +12,7 @@ tags: [service, plugin, marketplace, customers]
 
 GSF-E is a governed software factory for building enterprise-grade software with your own AI coding assistant (today, Claude Code). It guides your AI through 11 phases, one step at a time, with a checkpoint after each that only a person can sign, and it adds locks against risky actions. You only chat. Your code, your documents and the project's signed record stay in your own repository.
 
-This repository holds the plugin only: the routines your AI follows, the set-up and upgrade scripts, and the public keys that check the safety kit. The method's steps come from the GSF-E service at `https://gsfe.aiforproducts.in`, one at a time, when your project reaches them.
+This repository holds the plugin only: a short pointer for each GSF-E routine, so your AI knows when to use it; the routines that must work before you sign in or without the service (signing in, setting up, updating the plugin, upgrading, exporting your data, disconnecting and closing your account); their scripts; and the public keys that check the safety kit. The method's steps, and the other routines' instructions, come from the GSF-E service at `https://gsfe.aiforproducts.in`, one at a time, when your project reaches them.
 
 **Price:** free until paid plans open. Nothing is charged now. You get at least 7 days' notice before paid plans start, and nothing is ever charged automatically. See [aiforproducts.in/products/gsf-e](https://aiforproducts.in/products/gsf-e/).
 
