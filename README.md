@@ -4,7 +4,7 @@ status: living
 owner: Arjun Sharma
 phase: any
 created: 2026-11-18
-updated: 2026-12-14
+updated: 2026-12-23
 tags: [service, plugin, marketplace, customers]
 ---
 
@@ -28,15 +28,15 @@ GSF-E's [Security and trust page](https://aiforproducts.in/products/gsf-e/securi
 
 1. **Add the plugin to Claude Code,** once per computer. Pick the way that matches how you use Claude Code:
 
+   - **Claude Code in VS Code:** type `/plugins` and press Enter: the **Manage plugins** window opens. On its **Marketplaces** tab, enter `aiforproducts/gsf-e-plugin` and add it. Then, on its **Plugins** tab, find **gsf-e**, click **Install** and choose **Install for you**.
+
    - **Claude Code in a terminal:** type this, press Enter, and choose **Install for you**. Claude Code first asks you to confirm this marketplace, then shows what the plugin adds (its skills, its hook and its connection to GSF-E).
 
      ```
      /plugin install gsf-e --marketplace aiforproducts/gsf-e-plugin
      ```
 
-     This needs Claude Code 2.1.275 or later; on an older one, type `/plugin marketplace add aiforproducts/gsf-e-plugin`, then `/plugin install gsf-e@aiforproducts`.
-
-   - **Claude Code in VS Code:** type `/plugins` and press Enter: the **Manage plugins** window opens. On its **Marketplaces** tab, enter `aiforproducts/gsf-e-plugin` and add it. Then, on its **Plugins** tab, find **gsf-e**, click **Install** and choose **Install for you**.
+     This works only in a terminal: anywhere else, Claude Code answers "/plugin isn't available in this environment", so in VS Code use the steps above, and in the Claude desktop app the terminal command below. It needs Claude Code 2.1.275 or later; on an older one, type `/plugin marketplace add aiforproducts/gsf-e-plugin`, then `/plugin install gsf-e@aiforproducts`.
 
    - **Either way:** or just say to Claude: "Install the GSF-E plugin from the aiforproducts/gsf-e-plugin marketplace on GitHub." Your AI adds this marketplace and installs `gsf-e@aiforproducts`; Claude Code asks you to confirm.
 
